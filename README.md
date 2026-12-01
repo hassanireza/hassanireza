@@ -21,31 +21,20 @@
 
 ## <img src="./assets/svg/index-01.svg" height="26" align="absmiddle" alt="01"/>&nbsp;&nbsp;About
 
-<table>
-<tr>
-<td width="65%" valign="top">
-
 I build production-grade interfaces where technical rigor meets visual craft: component architecture, design systems, motion, and full-stack integration, with accessibility and performance treated as requirements rather than finishing touches.
 
 I work the seam between mockup and shipped product, holding engineering discipline and design judgment to the same standard so the distance between the two stays as close to zero as possible.
 
 My day to day work runs on React, TypeScript and Vite, with Django, Wagtail and PostgreSQL behind content driven sites. Illustrator, Photoshop and After Effects sit alongside the code, so visual decisions and their implementation stay in one pair of hands.
 
-</td>
-<td width="35%" valign="top">
-
 <img src="./assets/svg/icons/spark.svg" width="20" height="20" align="absmiddle" alt=""/> <b>Core Strengths</b>
 
-<table>
-<tr><td width="64" align="center" valign="middle"><img src="./assets/svg/icons/pen.svg" width="32" height="32" alt=""/></td><td valign="middle">Design-to-code, Figma to production-ready websites</td></tr>
-<tr><td width="64" align="center" valign="middle"><img src="./assets/svg/icons/accessibility.svg" width="32" height="32" alt=""/></td><td valign="middle">Accessible, responsive interface engineering</td></tr>
-<tr><td width="64" align="center" valign="middle"><img src="./assets/svg/icons/motion.svg" width="32" height="32" alt=""/></td><td valign="middle">Motion and interaction design</td></tr>
-<tr><td width="64" align="center" valign="middle"><img src="./assets/svg/icons/blocks.svg" width="32" height="32" alt=""/></td><td valign="middle">Design systems at scale</td></tr>
-<tr><td width="64" align="center" valign="middle"><img src="./assets/svg/icons/database.svg" width="32" height="32" alt=""/></td><td valign="middle">Django and Wagtail integration</td></tr>
-</table>
-
-</td>
-</tr>
+<table width="100%">
+<tr><td width="44" align="center" valign="middle"><img src="./assets/svg/icons/pen.svg" width="28" height="28" alt=""/></td><td valign="middle">Design-to-code, Figma to production-ready websites</td></tr>
+<tr><td width="44" align="center" valign="middle"><img src="./assets/svg/icons/accessibility.svg" width="28" height="28" alt=""/></td><td valign="middle">Accessible, responsive interface engineering</td></tr>
+<tr><td width="44" align="center" valign="middle"><img src="./assets/svg/icons/motion.svg" width="28" height="28" alt=""/></td><td valign="middle">Motion and interaction design</td></tr>
+<tr><td width="44" align="center" valign="middle"><img src="./assets/svg/icons/blocks.svg" width="28" height="28" alt=""/></td><td valign="middle">Design systems at scale</td></tr>
+<tr><td width="44" align="center" valign="middle"><img src="./assets/svg/icons/database.svg" width="28" height="28" alt=""/></td><td valign="middle">Django and Wagtail integration</td></tr>
 </table>
 
 <br/>
@@ -65,11 +54,11 @@ My day to day work runs on React, TypeScript and Vite, with Django, Wagtail and 
 <img src="./assets/svg/icons/h-browser.svg" width="20" height="20" align="absmiddle" alt=""/> <b>What it does</b>
 
 <table width="100%">
-<tr><td width="64" align="center" valign="middle"><img src="./assets/svg/icons/particles.svg" width="32" height="32" alt=""/></td><td valign="middle">Landing page with a canvas-based particle field animation</td></tr>
-<tr><td width="64" align="center" valign="middle"><img src="./assets/svg/icons/board.svg" width="32" height="32" alt=""/></td><td valign="middle">A portfolio grid pulling from a single typed data source, so adding a project is a two-line edit, not a layout change</td></tr>
-<tr><td width="64" align="center" valign="middle"><img src="./assets/svg/icons/shield.svg" width="32" height="32" alt=""/></td><td valign="middle">A contact form protected by Cloudflare Turnstile, submitting through Formspree</td></tr>
-<tr><td width="64" align="center" valign="middle"><img src="./assets/svg/icons/alert.svg" width="32" height="32" alt=""/></td><td valign="middle">A branded 404 page for any unmatched route, styled to match the rest of the site</td></tr>
-<tr><td width="64" align="center" valign="middle"><img src="./assets/svg/icons/deploy.svg" width="32" height="32" alt=""/></td><td valign="middle">Zero manual deploys: CI lints, type-checks, builds, and publishes on every push</td></tr>
+<tr><td width="44" align="center" valign="middle"><img src="./assets/svg/icons/particles.svg" width="28" height="28" alt=""/></td><td valign="middle">Landing page with a canvas-based particle field animation</td></tr>
+<tr><td width="44" align="center" valign="middle"><img src="./assets/svg/icons/board.svg" width="28" height="28" alt=""/></td><td valign="middle">A portfolio grid pulling from a single typed data source, so adding a project is a two-line edit, not a layout change</td></tr>
+<tr><td width="44" align="center" valign="middle"><img src="./assets/svg/icons/shield.svg" width="28" height="28" alt=""/></td><td valign="middle">A contact form protected by Cloudflare Turnstile, submitting through Formspree</td></tr>
+<tr><td width="44" align="center" valign="middle"><img src="./assets/svg/icons/alert.svg" width="28" height="28" alt=""/></td><td valign="middle">A branded 404 page for any unmatched route, styled to match the rest of the site</td></tr>
+<tr><td width="44" align="center" valign="middle"><img src="./assets/svg/icons/deploy.svg" width="28" height="28" alt=""/></td><td valign="middle">Zero manual deploys: CI lints, type-checks, builds, and publishes on every push</td></tr>
 </table>
 
 <br/>
@@ -92,92 +81,37 @@ My day to day work runs on React, TypeScript and Vite, with Django, Wagtail and 
 
 ## <img src="./assets/svg/index-03.svg" height="26" align="absmiddle" alt="03"/>&nbsp;&nbsp;Tech Stack
 
-<table align="center">
+<img src="./assets/svg/icons/monitor.svg" width="22" height="22" align="absmiddle" alt=""/> <b>Front-End</b>
 
-<tr>
-<td align="center" valign="top" width="25%">
+<img src="./assets/svg/chips/fe-javascript.svg" height="28" alt="JavaScript"/> <img src="./assets/svg/chips/fe-typescript.svg" height="28" alt="TypeScript"/> <img src="./assets/svg/chips/fe-react.svg" height="28" alt="React"/> <img src="./assets/svg/chips/fe-html5.svg" height="28" alt="HTML5"/> <img src="./assets/svg/chips/fe-css.svg" height="28" alt="CSS"/>
 
-<img src="./assets/svg/icons/monitor.svg" width="28" height="28" align="absmiddle" alt=""/>
 <br/>
-<b>Front-End</b>
-<br/><br/>
-<img src="./assets/svg/chips/fe-javascript.svg" height="28" alt="JavaScript"/><br/><img src="./assets/svg/chips/fe-typescript.svg" height="28" alt="TypeScript"/><br/><img src="./assets/svg/chips/fe-react.svg" height="28" alt="React"/><br/><img src="./assets/svg/chips/fe-html5.svg" height="28" alt="HTML5"/><br/><img src="./assets/svg/chips/fe-css.svg" height="28" alt="CSS"/>
 
-</td>
-<td align="center" valign="top" width="25%">
+<img src="./assets/svg/icons/server.svg" width="22" height="22" align="absmiddle" alt=""/> <b>Back-End &amp; CMS</b>
 
-<img src="./assets/svg/icons/server.svg" width="28" height="28" align="absmiddle" alt=""/>
+<img src="./assets/svg/chips/be-python.svg" height="28" alt="Python"/> <img src="./assets/svg/chips/be-django.svg" height="28" alt="Django"/> <img src="./assets/svg/chips/be-wagtail.svg" height="28" alt="Wagtail"/> <img src="./assets/svg/chips/be-postgresql.svg" height="28" alt="PostgreSQL"/>
+
 <br/>
-<b>Back-End &amp; CMS</b>
-<br/><br/>
-<img src="./assets/svg/chips/be-python.svg" height="28" alt="Python"/><br/><img src="./assets/svg/chips/be-django.svg" height="28" alt="Django"/><br/><img src="./assets/svg/chips/be-wagtail.svg" height="28" alt="Wagtail"/><br/><img src="./assets/svg/chips/be-postgresql.svg" height="28" alt="PostgreSQL"/>
 
-</td>
-<td align="center" valign="top" width="25%">
+<img src="./assets/svg/icons/pen.svg" width="22" height="22" align="absmiddle" alt=""/> <b>Design &amp; Creative</b>
 
-<img src="./assets/svg/icons/pen.svg" width="28" height="28" align="absmiddle" alt=""/>
+<img src="./assets/svg/chips/de-illustrator.svg" height="28" alt="Illustrator"/> <img src="./assets/svg/chips/de-photoshop.svg" height="28" alt="Photoshop"/> <img src="./assets/svg/chips/de-after-effects.svg" height="28" alt="After Effects"/> <img src="./assets/svg/chips/de-premiere-pro.svg" height="28" alt="Premiere Pro"/>
+
 <br/>
-<b>Design &amp; Creative</b>
-<br/><br/>
-<img src="./assets/svg/chips/de-illustrator.svg" height="28" alt="Illustrator"/><br/><img src="./assets/svg/chips/de-photoshop.svg" height="28" alt="Photoshop"/><br/><img src="./assets/svg/chips/de-after-effects.svg" height="28" alt="After Effects"/><br/><img src="./assets/svg/chips/de-premiere-pro.svg" height="28" alt="Premiere Pro"/>
 
-</td>
-<td align="center" valign="top" width="25%">
+<img src="./assets/svg/icons/wrench.svg" width="22" height="22" align="absmiddle" alt=""/> <b>Tooling</b>
 
-<img src="./assets/svg/icons/wrench.svg" width="28" height="28" align="absmiddle" alt=""/>
-<br/>
-<b>Tooling</b>
-<br/><br/>
-<img src="./assets/svg/chips/tl-git.svg" height="28" alt="Git"/><br/><img src="./assets/svg/chips/tl-github.svg" height="28" alt="GitHub"/><br/><img src="./assets/svg/chips/tl-vite.svg" height="28" alt="Vite"/>
-
-</td>
-</tr>
-
-</table>
+<img src="./assets/svg/chips/tl-git.svg" height="28" alt="Git"/> <img src="./assets/svg/chips/tl-github.svg" height="28" alt="GitHub"/> <img src="./assets/svg/chips/tl-vite.svg" height="28" alt="Vite"/>
 
 <br/>
 
 ## <img src="./assets/svg/index-04.svg" height="26" align="absmiddle" alt="04"/>&nbsp;&nbsp;Design Philosophy
 
-<table align="center">
-<tr>
-<td align="center" width="25%" valign="top">
-
-<img src="./assets/svg/icons/user.svg" width="28" height="28" align="absmiddle" alt=""/>
-<br/>
-<b>User-First</b>
-<br/>
-<sub>Every decision traces back to how someone actually interacts with the product.</sub>
-
-</td>
-<td align="center" width="25%" valign="top">
-
-<img src="./assets/svg/icons/blocks.svg" width="28" height="28" align="absmiddle" alt=""/>
-<br/>
-<b>Component Integrity</b>
-<br/>
-<sub>Clean abstractions and consistent patterns that scale without friction.</sub>
-
-</td>
-<td align="center" width="25%" valign="top">
-
-<img src="./assets/svg/icons/eye.svg" width="28" height="28" align="absmiddle" alt=""/>
-<br/>
-<b>Accessible by Default</b>
-<br/>
-<sub>Not a finishing touch. A baseline requirement from day one.</sub>
-
-</td>
-<td align="center" width="25%" valign="top">
-
-<img src="./assets/svg/icons/gauge.svg" width="28" height="28" align="absmiddle" alt=""/>
-<br/>
-<b>Performance as UX</b>
-<br/>
-<sub>Speed and responsiveness are features, not post-launch fixes.</sub>
-
-</td>
-</tr>
+<table width="100%">
+<tr><td width="44" align="center" valign="top"><img src="./assets/svg/icons/user.svg" width="28" height="28" alt=""/></td><td valign="top"><b>User-First</b><br/><sub>Every decision traces back to how someone actually interacts with the product.</sub></td></tr>
+<tr><td width="44" align="center" valign="top"><img src="./assets/svg/icons/blocks.svg" width="28" height="28" alt=""/></td><td valign="top"><b>Component Integrity</b><br/><sub>Clean abstractions and consistent patterns that scale without friction.</sub></td></tr>
+<tr><td width="44" align="center" valign="top"><img src="./assets/svg/icons/eye.svg" width="28" height="28" alt=""/></td><td valign="top"><b>Accessible by Default</b><br/><sub>Not a finishing touch. A baseline requirement from day one.</sub></td></tr>
+<tr><td width="44" align="center" valign="top"><img src="./assets/svg/icons/gauge.svg" width="28" height="28" alt=""/></td><td valign="top"><b>Performance as UX</b><br/><sub>Speed and responsiveness are features, not post-launch fixes.</sub></td></tr>
 </table>
 
 <br/>
@@ -206,13 +140,13 @@ Every project I ship carries a written brand system before a single line of inte
 
 <div align="center">
 
-<img src="./assets/svg/palette-banner.svg" width="100%" alt="Abyssal Liturgy palette: Void #050506, Charcoal #111318, Cold Slate #2b3038, Ash Gray #6d727b, Bone White #e9e4da, Bio Residue #3c4b46. Ninety-five percent black, one light source."/>
+<img src="./assets/svg/palette-banner.svg" width="560" alt="Abyssal Liturgy palette: Void #08090b, Charcoal #0d1013, Deep Charcoal #12161a, Oxidized Silver #7c8891, Ash #7f8589, Fog #9aa3a8, Bright Silver #c9cfd2, Bone #e6e3da, and a gilt ramp of Gilt Deep #7e5d24, Gilt #c2a052, Gilt Light #e3cc8d and Gilt Peak #eee3c2. Ninety-five percent black, one light source."/>
 
 </div>
 
 <br/>
 
-**Governing rule:** ninety-five percent black, one light source, texture over color as the primary signal.
+**Governing rule:** ninety-five percent black, one light source, texture over color as the primary signal. Gilt is the one warm light, used only in graphics and never as body text.
 
 <div align="center">
 
