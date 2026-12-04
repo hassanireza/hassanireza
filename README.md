@@ -25,6 +25,8 @@ I build production-grade interfaces where technical rigor meets visual craft: co
 
 I work the seam between mockup and shipped product, holding engineering discipline and design judgment to the same standard so the distance between the two stays as close to zero as possible.
 
+Alongside the interfaces I make films from code: trailers and motion pieces drawn frame by frame in Python, Pillow and FFmpeg, with scores synthesized in code. Interfaces and films, made of code and light.
+
 My day to day work runs on React, TypeScript and Vite, with Django, Wagtail and PostgreSQL behind content driven sites. Illustrator, Photoshop and After Effects sit alongside the code, so visual decisions and their implementation stay in one pair of hands.
 
 <img src="./assets/svg/icons/spark.svg" width="20" height="20" align="absmiddle" alt=""/> <b>Core Strengths</b>
