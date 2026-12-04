@@ -5,7 +5,7 @@
 <radialGradient id="glow" cx="50%" cy="6%" r="60%"><stop offset="0%" stop-color="#9aa3a8" stop-opacity="0.14"/><stop offset="100%" stop-color="#08090b" stop-opacity="0"/></radialGradient>
 <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#08090b"/><stop offset="55%" stop-color="#08090b"/><stop offset="100%" stop-color="#08090b"/></linearGradient>
 <linearGradient id="sw" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#e6e3da" stop-opacity="0"/><stop offset=".5" stop-color="#e6e3da" stop-opacity=".85"/><stop offset="1" stop-color="#e6e3da" stop-opacity="0"/></linearGradient>
-<radialGradient id="halo"><stop offset="0" stop-color="#c2a052" stop-opacity=".30"/><stop offset="1" stop-color="#c2a052" stop-opacity="0"/></radialGradient>
+<radialGradient id="halo"><stop offset="0" stop-color="#94bcd8" stop-opacity=".30"/><stop offset="1" stop-color="#94bcd8" stop-opacity="0"/></radialGradient>
 <clipPath id="rule"><rect x="120" y="209" width="960" height="2"/></clipPath>
 <clipPath id="frame"><rect width="1200" height="260"/></clipPath>
 </defs>
@@ -16,12 +16,12 @@
 <rect x="0.5" y="0.5" width="1199" height="259" fill="none" stroke="#e6e3da" stroke-opacity=".16"/>
 
 <circle class="pulse" cx="600" cy="34" r="34" fill="url(#halo)"/>
-<circle class="spin" cx="600" cy="34" r="29" fill="none" stroke="#c2a052" stroke-opacity=".6" stroke-dasharray="1.5 6.5"/>
-<circle cx="600" cy="34" r="20" stroke="#7e5d24" stroke-opacity="1" fill="none"/>
-<circle cx="600" cy="34" r="12" stroke="#c2a052" stroke-opacity="0.7" fill="none"/>
-<circle class="ring motion" cx="600" cy="34" r="12" fill="none" stroke="#c2a052" stroke-opacity=".5"/>
-<circle class="pulse" cx="600" cy="34" r="2" fill="#e3cc8d"/>
-<g class="motion"><circle r="2.2" fill="#e3cc8d"><animateMotion dur="14s" repeatCount="indefinite" path="M620 34 A20 20 0 1 1 580 34 A20 20 0 1 1 620 34"/></circle></g>
+<circle class="spin" cx="600" cy="34" r="29" fill="none" stroke="#94bcd8" stroke-opacity=".6" stroke-dasharray="1.5 6.5"/>
+<circle cx="600" cy="34" r="20" stroke="#5d7f9a" stroke-opacity="1" fill="none"/>
+<circle cx="600" cy="34" r="12" stroke="#94bcd8" stroke-opacity="0.7" fill="none"/>
+<circle class="ring motion" cx="600" cy="34" r="12" fill="none" stroke="#94bcd8" stroke-opacity=".5"/>
+<circle class="pulse" cx="600" cy="34" r="2" fill="#cfe6f5"/>
+<g class="motion"><circle r="2.2" fill="#cfe6f5"><animateMotion dur="14s" repeatCount="indefinite" path="M620 34 A20 20 0 1 1 580 34 A20 20 0 1 1 620 34"/></circle></g>
 
 <text class="in" style="animation-delay:.15s" x="600" y="140" text-anchor="middle" font-family="'Cormorant Garamond', Georgia, 'Times New Roman', serif" font-style="italic" font-weight="400" font-size="64" letter-spacing="1" fill="#e6e3da">Reza Hassani</text>
 <text class="in" style="animation-delay:.5s" x="600" y="178" text-anchor="middle" font-family="'JetBrains Mono', 'Courier New', monospace" font-size="15" letter-spacing="2.5" fill="#9aa3a8">FRONT-END DEVELOPER &#183; UI/UX DESIGNER &#183; CREATIVE TECHNOLOGIST</text>
