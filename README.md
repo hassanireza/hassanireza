@@ -140,38 +140,17 @@ Every project I ship carries a written brand system before a single line of inte
 
 <div align="center">
 
-<img src="./assets/svg/palette-banner.svg" width="560" alt="Abyssal Liturgy palette: Void #08090b, Charcoal #0d1013, Deep Charcoal #12161a, Oxidized Silver #7c8891, Ash #7f8589, Fog #9aa3a8, Bright Silver #c9cfd2, Bone #e6e3da, and a gilt ramp of Gilt Deep #7e5d24, Gilt #c2a052, Gilt Light #e3cc8d and Gilt Peak #eee3c2. Ninety-five percent black, one light source."/>
+<img src="./assets/svg/palette-banner.svg" width="560" alt="Abyssal Liturgy palette: Void #08090b, Charcoal #0d1013, Deep Charcoal #12161a, Oxidized Silver #7c8891, Ash #7f8589, Fog #9aa3a8, Bright Silver #c9cfd2, Bone #e6e3da, and a diamond ramp of Diamond Deep #7e5d24, Diamond #c2a052, Diamond Light #e3cc8d and Diamond Peak #eee3c2. Ninety-five percent black, one light source."/>
 
 </div>
 
 <br/>
 
-**Governing rule:** ninety-five percent black, one light source, texture over color as the primary signal. Gilt is the one warm light, used only in graphics and never as body text.
+**Governing rule:** ninety-five percent black, one light source, texture over color as the primary signal. Diamond is the one cold light, a near-colourless blue-white that flashes white with a rare fringe of spectral fire. It is used only in graphics and never as body text.
 
 <div align="center">
 
 <a href="https://hassanireza.github.io/branding"><img src="./assets/svg/buttons/brand.svg" height="48" alt="View the brand and art direction"/></a>
-
-</div>
-
-<br/>
-
-## <img src="./assets/svg/index-06.svg" height="26" align="absmiddle" alt="06"/>&nbsp;&nbsp;Highlighted Project
-
-<div align="center">
-
-<a href="https://woodlandchess.github.io/">
-  <img src="./assets/svg/woodland-banner.svg" width="100%" alt="Woodland Chess banner: Play with intent. Three modes: Computer, Play online and Puzzles."/>
-</a>
-
-<br/><br/>
-
-<img src="./assets/svg/mark-woodland.svg" width="40" height="40" alt=""/>
-
-### [Woodland Chess](https://woodlandchess.github.io/)
-
-<a href="https://woodlandchess.github.io/"><img src="./assets/svg/buttons/play.svg" height="48" alt="Play Woodland Chess"/></a>
-<a href="https://github.com/woodlandChess/woodlandChess.github.io"><img src="./assets/svg/buttons/source.svg" height="48" alt="Woodland Chess source on GitHub"/></a>
 
 </div>
 
